@@ -39,6 +39,7 @@
 ### 五、使用说明
 - [使用说明](#五-使用说明)
 
+<img width="750" height="892" alt="海报" src="https://github.com/user-attachments/assets/91f1c019-cbe6-47e4-be7c-4b358f596a7e" />
 
 
 ---
